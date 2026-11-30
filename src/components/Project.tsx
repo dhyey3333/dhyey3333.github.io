@@ -16,7 +16,7 @@ const projects: ProjectItem[] = [
         image: routera,
         link: "https://github.com/dhyey3333/routera",
         alt: "ROUTERA's control room: a confirmed road closure, the affected containers on a live map and a plan waiting for approval",
-        text: "2nd place and ₹50,000 at SAP Hackfest 2026, a national-level hackathon, with team Code Catalyst. When a road, port, market or tariff breaks, ROUTERA re-plans every affected container of grapes, mangoes, onions and other perishables by the shelf life left on arrival, what each market pays and how much it can take before its price drops. Runs on SAP BTP with five live feeds (weather, UN/EU disaster alerts, TomTom traffic, news, ships); a person approves every move, from the control room or Telegram, and each decision goes into a tamper-evident log.",
+        text: "1st Runner-up and ₹50,000 at SAP Hackfest 2026, a national-level hackathon, with team Code Catalyst. When a road, port, market or tariff breaks, ROUTERA re-plans every affected container of grapes, mangoes, onions and other perishables by the shelf life left on arrival, what each market pays and how much it can take before its price drops. Runs on SAP BTP with five live feeds (weather, UN/EU disaster alerts, TomTom traffic, news, ships); a person approves every move, from the control room or Telegram, and each decision goes into a tamper-evident log.",
         tags: "Python · FastAPI · SAP BTP · Leaflet · GSAP",
     },
     {

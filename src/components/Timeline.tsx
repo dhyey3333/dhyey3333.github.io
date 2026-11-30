@@ -15,7 +15,7 @@ const entries: Entry[] = [
   { date: "May 2026 – Jun 2026", icon: faBriefcase, title: "Full-Stack Developer Intern", place: "Digizura Technologies Pvt. Ltd., Bangalore",
     text: "Built CableNXT, a MERN-stack billing app for local cable operators: role-based JWT login, subscribers, packages, automatic invoicing and a revenue dashboard.",
     link: { href: "/Digizura_Internship_Certificate.pdf", label: "View internship certificate" } },
-  { date: "Nov 2026", icon: faTrophy, title: "SAP Hackfest 2026: 2nd Place", place: "National level · Team Code Catalyst · ₹50,000 prize",
+  { date: "Nov 2026", icon: faTrophy, title: "SAP Hackfest 2026: 1st Runner-up", place: "National level · Team Code Catalyst · ₹50,000 prize",
     text: "Built ROUTERA, agentic AI that re-plans perishable farm exports when roads, ports, markets or tariffs break, and demoed it live on SAP BTP.",
     link: { href: "https://github.com/dhyey3333/routera", label: "View the code" } },
   { date: "Sep 2026", icon: faTrophy, title: "Argonyx Hackathon", place: "Team project",
