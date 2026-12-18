@@ -23,7 +23,7 @@ const projects: ProjectItem[] = [
         title: "Nightshift QA: AI Regression Testing Platform",
         image: nightshift,
         link: "https://nightshift-qa.github.io",
-        alt: "Nightshift QA showing a test run with a visual bug caught",
+        alt: "Nightshift QA run page: a test failed because a practice shop's grand total was $123.13 instead of $23.13",
         text: "An AI tester that runs plain-English test cases in a real browser. A judge model must quote proof from the page for every result, which gave 0 false passes in ~400 benchmark runs. It caught 23/23 planted bugs and judged 28/28 public practice sites correctly. Live multi-tenant web app with nightly runs and client reports.",
         tags: "Python · Playwright · Vision-language models · SQLite",
     },
