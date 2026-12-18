@@ -1,24 +1,24 @@
 {
   "files": {
     "main.css": "/static/css/main.f1eac0f3.css",
-    "main.js": "/static/js/main.eb02d623.js",
+    "main.js": "/static/js/main.9b7a4164.js",
     "static/js/453.0126a1b5.chunk.js": "/static/js/453.0126a1b5.chunk.js",
     "static/media/bg-light.png": "/static/media/bg-light.bac0efb485244a522981.png",
     "static/media/bg-dark.png": "/static/media/bg-dark.f420c6b8458af72de935.png",
     "static/media/routera.jpg": "/static/media/routera.bbe5e28b862e9ab7a578.jpg",
     "static/media/conceptai.jpg": "/static/media/conceptai.0316e1eecbf39e06983c.jpg",
     "static/media/threat.jpg": "/static/media/threat.4800df2a0648e7103e2b.jpg",
+    "static/media/nightshift.jpg": "/static/media/nightshift.b0633482bd17a1ab8944.jpg",
     "static/media/privagent.jpg": "/static/media/privagent.19d2b4cc706c1b7ea1c6.jpg",
-    "static/media/nightshift.jpg": "/static/media/nightshift.c0b327c4e8f85d00b2f2.jpg",
     "static/media/fraud.jpg": "/static/media/fraud.0494b62377f9ef2e87d3.jpg",
     "index.html": "/index.html",
     "static/media/avatar.svg": "/static/media/avatar.57ae6038408620ad383f7fe0700a0459.svg",
     "main.f1eac0f3.css.map": "/static/css/main.f1eac0f3.css.map",
-    "main.eb02d623.js.map": "/static/js/main.eb02d623.js.map",
+    "main.9b7a4164.js.map": "/static/js/main.9b7a4164.js.map",
     "453.0126a1b5.chunk.js.map": "/static/js/453.0126a1b5.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f1eac0f3.css",
-    "static/js/main.eb02d623.js"
+    "static/js/main.9b7a4164.js"
   ]
 }
