@@ -7,7 +7,8 @@ import fraud from '../assets/images/fraud.jpg';
 import routera from '../assets/images/routera.jpg';
 import '../assets/styles/Project.scss';
 
-type ProjectItem = { title: string; image: string; link?: string; alt: string; text: string; tags: string };
+type ProjectItem = { title: string; image: string; link?: string; alt: string; text: string; tags: string;
+    links?: { href: string; label: string }[] };
 
 // Every number here is a measured result from the project's own benchmark, or a prize actually won.
 const projects: ProjectItem[] = [
@@ -24,7 +25,8 @@ const projects: ProjectItem[] = [
         image: nightshift,
         link: "https://nightshift-qa.github.io",
         alt: "Nightshift QA run page: a test failed because a practice shop's grand total was $123.13 instead of $23.13",
-        text: "An AI tester that runs plain-English test cases in a real browser. A judge model must quote proof from the page for every result, which gave 0 false passes in ~400 benchmark runs. It caught 23/23 planted bugs and judged 28/28 public practice sites correctly. Live multi-tenant web app with nightly runs and client reports.",
+        text: "An AI tester that runs plain-English test cases in a real browser. A judge model must quote proof from the page for every result, which gave 0 false passes in ~400 benchmark runs. It caught 23/23 planted bugs and judged 28/28 public practice sites correctly. Live multi-tenant web app with nightly runs and client reports. Its testing method is also a free agent skill on the Agensi marketplace, so other AI agents with a browser can test sites the same way.",
+        links: [{ href: "https://agensi.io/skills/qa", label: "Get the free skill on Agensi" }],
         tags: "Python · Playwright · Vision-language models · SQLite",
     },
     {
@@ -77,6 +79,9 @@ function Project() {
                         <h2>{project.title}</h2>
                     </>}
                     <p>{project.text}</p>
+                    {project.links && <p className="project-links">{project.links.map((l) => (
+                        <a key={l.href} href={l.href} target="_blank" rel="noreferrer">{l.label}</a>
+                    ))}</p>}
                     <p className="project-tags">{project.tags}</p>
                 </div>
             ))}

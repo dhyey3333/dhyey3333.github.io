@@ -26,6 +26,12 @@
     margin-top: -4px;
 }
 
+.project p.project-links a {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .zoom {
     border-radius: 5px;
     transition: transform .2s;
